@@ -46,3 +46,7 @@ install: apk
 # Follow the app's log on the phone (the app must be running)
 log:
     nix develop -c sh -c 'adb logcat --pid=$(adb shell pidof io.github.florianvazelle.obcremote)'
+
+# Put the screenshots in docs/ inside a phone, in docs/mock/ (after changing one)
+mockups:
+    nix shell --inputs-from . nixpkgs#imagemagick -c sh -ec 'mkdir -p docs/mock; for f in docs/*.png; do magick -background none docs/phone.svg "$f" -geometry +120+176 -composite -strip "docs/mock/${f##*/}"; done'

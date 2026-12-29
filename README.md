@@ -7,11 +7,11 @@ A free Android app that turns your phone into a button remote for indoor cycling
 
 It speaks [OpenBikeControl](https://github.com/OpenBikeControl/openbikecontrol-protocol) version 1, over Bluetooth and over your home network at the same time. The indoor app must run on **another device**, such as a computer, tablet or TV box.
 
-| Waiting for an app | Connected: only the buttons it supports | In French |
+| Waiting for an app | Connected | In French |
 |---|---|---|
-| <img src="docs/all-buttons.png" width="240" alt="Two large shift buttons above a grid of 34 smaller buttons, each with an icon and a name"> | <img src="docs/connected.png" width="240" alt="Connected to an example app: the shift buttons and nine larger buttons, such as Brake, Pause and Lap"> | <img src="docs/french.png" width="240" alt="The same screen with every button in French"> |
+| <img src="docs/mock/all-buttons.png" width="280" alt="Two large shift buttons above a grid of 34 smaller buttons, each with an icon and a name"> | <img src="docs/mock/connected.png" width="280" alt="Connected to an example app: the shift buttons and nine larger buttons, such as Brake, Pause and Lap"> | <img src="docs/mock/french.png" width="280" alt="The same screen with every button in French"> |
 
-These were made on a computer, with an example app and the Bluetooth status filled in.
+These were made on a computer, with an example app and the Bluetooth status filled in, and the phone drawn around them.
 
 ## Which apps work with it?
 
@@ -75,7 +75,7 @@ English, Chinese (Simplified), Dutch, French, German, Italian, Japanese, Korean,
 | `i18n/` | translations, one file per language |
 | `icons/` | one icon per button, named after it |
 | `android-plugin/` | Kotlin: the Bluetooth controller and the network announcement |
-| `docs/` | the screenshots above |
+| `docs/` | the screenshots above; `just mockups` puts them in the phone, `docs/phone.svg` |
 | `tests/` | tests that run without a phone |
 | `openspec/` | the plan and the exact behaviour |
 
