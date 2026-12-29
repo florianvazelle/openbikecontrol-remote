@@ -1,0 +1,175 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Shift Up"
+msgstr "기어 +"
+
+msgid "Shift Down"
+msgstr "기어 −"
+
+msgid "Up"
+msgstr "위"
+
+msgid "Down"
+msgstr "아래"
+
+msgid "Left"
+msgstr "왼쪽"
+
+msgid "Right"
+msgstr "오른쪽"
+
+msgid "Select"
+msgstr "선택"
+
+msgid "Back"
+msgstr "뒤로"
+
+msgid "Menu"
+msgstr "메뉴"
+
+msgid "Home"
+msgstr "홈"
+
+msgid "Steer Left"
+msgstr "좌회전"
+
+msgid "Steer Right"
+msgstr "우회전"
+
+msgid "Brake"
+msgstr "브레이크"
+
+msgid "Emote"
+msgstr "감정 표현"
+
+msgid "Push to Talk"
+msgstr "말하기"
+
+msgid "Screenshot"
+msgstr "스크린샷"
+
+msgid "Harder"
+msgstr "더 어렵게"
+
+msgid "Easier"
+msgstr "더 쉽게"
+
+msgid "Skip Interval"
+msgstr "다음 인터벌"
+
+msgid "Pause"
+msgstr "일시정지"
+
+msgid "Resume"
+msgstr "계속하기"
+
+msgid "Lap"
+msgstr "랩"
+
+msgid "Prev Interval"
+msgstr "이전 인터벌"
+
+msgid "U-Turn"
+msgstr "유턴"
+
+msgid "Change Mode"
+msgstr "모드 변경"
+
+msgid "Take a Break"
+msgstr "휴식"
+
+msgid "Join Rider"
+msgstr "합류"
+
+msgid "Change Route"
+msgstr "경로 변경"
+
+msgid "Cruise Control"
+msgstr "크루즈"
+
+msgid "Camera View"
+msgstr "카메라"
+
+msgid "HUD"
+msgstr "HUD"
+
+msgid "Map"
+msgstr "지도"
+
+msgid "Spectate"
+msgstr "관전"
+
+msgid "Power-up 1"
+msgstr "파워업 1"
+
+msgid "Power-up 2"
+msgstr "파워업 2"
+
+msgid "Power-up 3"
+msgstr "파워업 3"
+
+msgid "Retry"
+msgstr "재시도"
+
+msgid "Choose “OBC Remote” in your indoor app"
+msgstr "실내 사이클링 앱에서 ‘OBC Remote’를 선택하세요"
+
+msgid "Connected to %s"
+msgstr "연결됨: %s"
+
+msgid "an app"
+msgstr "앱"
+
+msgid "Bluetooth: %s"
+msgstr "블루투스: %s"
+
+msgid "Network: %s"
+msgstr "네트워크: %s"
+
+msgid "ready"
+msgstr "준비됨"
+
+msgid "ready, may be listed as “%s”"
+msgstr "준비됨, ‘%s’(으)로 표시될 수 있음"
+
+msgid "starting…"
+msgstr "시작 중…"
+
+msgid "no port could be opened."
+msgstr "포트를 열 수 없습니다."
+
+msgid "not connected to Wi-Fi."
+msgstr "Wi-Fi에 연결되어 있지 않습니다."
+
+msgid "this phone cannot announce itself on the network."
+msgstr "이 휴대전화는 네트워크에 자신을 알릴 수 없습니다."
+
+msgid "could not be announced (code %s)."
+msgstr "알리지 못했습니다(코드 %s)."
+
+msgid "this phone has no Bluetooth."
+msgstr "이 휴대전화에는 블루투스가 없습니다."
+
+msgid "allow “Nearby devices” for OBC Remote in the system settings."
+msgstr "설정에서 OBC Remote에 ‘근처 기기’ 권한을 허용하세요."
+
+msgid "this phone cannot act as a Bluetooth controller."
+msgstr "이 휴대전화는 블루투스 컨트롤러로 사용할 수 없습니다."
+
+msgid "did not start."
+msgstr "시작하지 못했습니다."
+
+msgid "did not start (code %s)."
+msgstr "시작하지 못했습니다(코드 %s)."
+
+msgid "turned off."
+msgstr "꺼져 있습니다."
+
+msgid "port %s, only announced on Android."
+msgstr "포트 %s, Android에서만 알립니다."
+
+msgid "only available on Android."
+msgstr "Android에서만 사용할 수 있습니다."

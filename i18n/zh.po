@@ -1,0 +1,175 @@
+msgid ""
+msgstr ""
+"Language: zh\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Shift Up"
+msgstr "升档"
+
+msgid "Shift Down"
+msgstr "降档"
+
+msgid "Up"
+msgstr "上"
+
+msgid "Down"
+msgstr "下"
+
+msgid "Left"
+msgstr "左"
+
+msgid "Right"
+msgstr "右"
+
+msgid "Select"
+msgstr "选择"
+
+msgid "Back"
+msgstr "返回"
+
+msgid "Menu"
+msgstr "菜单"
+
+msgid "Home"
+msgstr "主页"
+
+msgid "Steer Left"
+msgstr "左转"
+
+msgid "Steer Right"
+msgstr "右转"
+
+msgid "Brake"
+msgstr "刹车"
+
+msgid "Emote"
+msgstr "表情"
+
+msgid "Push to Talk"
+msgstr "按住说话"
+
+msgid "Screenshot"
+msgstr "截图"
+
+msgid "Harder"
+msgstr "加大难度"
+
+msgid "Easier"
+msgstr "降低难度"
+
+msgid "Skip Interval"
+msgstr "跳过间歇"
+
+msgid "Pause"
+msgstr "暂停"
+
+msgid "Resume"
+msgstr "继续"
+
+msgid "Lap"
+msgstr "计圈"
+
+msgid "Prev Interval"
+msgstr "上个间歇"
+
+msgid "U-Turn"
+msgstr "掉头"
+
+msgid "Change Mode"
+msgstr "切换模式"
+
+msgid "Take a Break"
+msgstr "休息"
+
+msgid "Join Rider"
+msgstr "加入骑友"
+
+msgid "Change Route"
+msgstr "更换路线"
+
+msgid "Cruise Control"
+msgstr "定速巡航"
+
+msgid "Camera View"
+msgstr "视角"
+
+msgid "HUD"
+msgstr "HUD"
+
+msgid "Map"
+msgstr "地图"
+
+msgid "Spectate"
+msgstr "观战"
+
+msgid "Power-up 1"
+msgstr "道具 1"
+
+msgid "Power-up 2"
+msgstr "道具 2"
+
+msgid "Power-up 3"
+msgstr "道具 3"
+
+msgid "Retry"
+msgstr "重试"
+
+msgid "Choose “OBC Remote” in your indoor app"
+msgstr "请在室内骑行应用中选择“OBC Remote”"
+
+msgid "Connected to %s"
+msgstr "已连接：%s"
+
+msgid "an app"
+msgstr "应用"
+
+msgid "Bluetooth: %s"
+msgstr "蓝牙：%s"
+
+msgid "Network: %s"
+msgstr "网络：%s"
+
+msgid "ready"
+msgstr "就绪"
+
+msgid "ready, may be listed as “%s”"
+msgstr "就绪，可能显示为“%s”"
+
+msgid "starting…"
+msgstr "正在启动…"
+
+msgid "no port could be opened."
+msgstr "无法打开端口。"
+
+msgid "not connected to Wi-Fi."
+msgstr "未连接 Wi-Fi。"
+
+msgid "this phone cannot announce itself on the network."
+msgstr "此手机无法在网络上广播自身。"
+
+msgid "could not be announced (code %s)."
+msgstr "广播失败（代码 %s）。"
+
+msgid "this phone has no Bluetooth."
+msgstr "此手机没有蓝牙。"
+
+msgid "allow “Nearby devices” for OBC Remote in the system settings."
+msgstr "请在系统设置中允许 OBC Remote 使用“附近的设备”。"
+
+msgid "this phone cannot act as a Bluetooth controller."
+msgstr "此手机无法用作蓝牙控制器。"
+
+msgid "did not start."
+msgstr "启动失败。"
+
+msgid "did not start (code %s)."
+msgstr "启动失败（代码 %s）。"
+
+msgid "turned off."
+msgstr "已关闭。"
+
+msgid "port %s, only announced on Android."
+msgstr "端口 %s，仅在 Android 上广播。"
+
+msgid "only available on Android."
+msgstr "仅在 Android 上可用。"

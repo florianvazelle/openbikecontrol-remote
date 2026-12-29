@@ -1,0 +1,175 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Shift Up"
+msgstr "Gang +"
+
+msgid "Shift Down"
+msgstr "Gang −"
+
+msgid "Up"
+msgstr "Hoch"
+
+msgid "Down"
+msgstr "Runter"
+
+msgid "Left"
+msgstr "Links"
+
+msgid "Right"
+msgstr "Rechts"
+
+msgid "Select"
+msgstr "Auswählen"
+
+msgid "Back"
+msgstr "Zurück"
+
+msgid "Menu"
+msgstr "Menü"
+
+msgid "Home"
+msgstr "Start"
+
+msgid "Steer Left"
+msgstr "Links lenken"
+
+msgid "Steer Right"
+msgstr "Rechts lenken"
+
+msgid "Brake"
+msgstr "Bremsen"
+
+msgid "Emote"
+msgstr "Emote"
+
+msgid "Push to Talk"
+msgstr "Sprechen"
+
+msgid "Screenshot"
+msgstr "Screenshot"
+
+msgid "Harder"
+msgstr "Schwerer"
+
+msgid "Easier"
+msgstr "Leichter"
+
+msgid "Skip Interval"
+msgstr "Intervall vor"
+
+msgid "Pause"
+msgstr "Pause"
+
+msgid "Resume"
+msgstr "Fortsetzen"
+
+msgid "Lap"
+msgstr "Runde"
+
+msgid "Prev Interval"
+msgstr "Intervall zur."
+
+msgid "U-Turn"
+msgstr "Wenden"
+
+msgid "Change Mode"
+msgstr "Modus"
+
+msgid "Take a Break"
+msgstr "Rast machen"
+
+msgid "Join Rider"
+msgstr "Mitfahren"
+
+msgid "Change Route"
+msgstr "Route ändern"
+
+msgid "Cruise Control"
+msgstr "Tempomat"
+
+msgid "Camera View"
+msgstr "Kamera"
+
+msgid "HUD"
+msgstr "HUD"
+
+msgid "Map"
+msgstr "Karte"
+
+msgid "Spectate"
+msgstr "Zuschauen"
+
+msgid "Power-up 1"
+msgstr "Power-up 1"
+
+msgid "Power-up 2"
+msgstr "Power-up 2"
+
+msgid "Power-up 3"
+msgstr "Power-up 3"
+
+msgid "Retry"
+msgstr "Erneut"
+
+msgid "Choose “OBC Remote” in your indoor app"
+msgstr "Wähle „OBC Remote“ in deiner Indoor-App"
+
+msgid "Connected to %s"
+msgstr "Verbunden mit %s"
+
+msgid "an app"
+msgstr "einer App"
+
+msgid "Bluetooth: %s"
+msgstr "Bluetooth: %s"
+
+msgid "Network: %s"
+msgstr "Netzwerk: %s"
+
+msgid "ready"
+msgstr "bereit"
+
+msgid "ready, may be listed as “%s”"
+msgstr "bereit, evtl. als „%s“ angezeigt"
+
+msgid "starting…"
+msgstr "startet…"
+
+msgid "no port could be opened."
+msgstr "kein Port konnte geöffnet werden."
+
+msgid "not connected to Wi-Fi."
+msgstr "nicht mit dem WLAN verbunden."
+
+msgid "this phone cannot announce itself on the network."
+msgstr "dieses Telefon kann sich nicht im Netzwerk ankündigen."
+
+msgid "could not be announced (code %s)."
+msgstr "Ankündigung fehlgeschlagen (Code %s)."
+
+msgid "this phone has no Bluetooth."
+msgstr "dieses Telefon hat kein Bluetooth."
+
+msgid "allow “Nearby devices” for OBC Remote in the system settings."
+msgstr "erlaube „Geräte in der Nähe“ für OBC Remote in den Einstellungen."
+
+msgid "this phone cannot act as a Bluetooth controller."
+msgstr "dieses Telefon kann nicht als Bluetooth-Controller dienen."
+
+msgid "did not start."
+msgstr "Start fehlgeschlagen."
+
+msgid "did not start (code %s)."
+msgstr "Start fehlgeschlagen (Code %s)."
+
+msgid "turned off."
+msgstr "ausgeschaltet."
+
+msgid "port %s, only announced on Android."
+msgstr "Port %s, nur unter Android angekündigt."
+
+msgid "only available on Android."
+msgstr "nur unter Android verfügbar."

@@ -1,0 +1,175 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Shift Up"
+msgstr "Передача +"
+
+msgid "Shift Down"
+msgstr "Передача −"
+
+msgid "Up"
+msgstr "Вверх"
+
+msgid "Down"
+msgstr "Вниз"
+
+msgid "Left"
+msgstr "Влево"
+
+msgid "Right"
+msgstr "Вправо"
+
+msgid "Select"
+msgstr "Выбрать"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Home"
+msgstr "Домой"
+
+msgid "Steer Left"
+msgstr "Руль влево"
+
+msgid "Steer Right"
+msgstr "Руль вправо"
+
+msgid "Brake"
+msgstr "Тормоз"
+
+msgid "Emote"
+msgstr "Эмоция"
+
+msgid "Push to Talk"
+msgstr "Говорить"
+
+msgid "Screenshot"
+msgstr "Снимок"
+
+msgid "Harder"
+msgstr "Тяжелее"
+
+msgid "Easier"
+msgstr "Легче"
+
+msgid "Skip Interval"
+msgstr "След. интерв."
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "Resume"
+msgstr "Продолжить"
+
+msgid "Lap"
+msgstr "Круг"
+
+msgid "Prev Interval"
+msgstr "Пред. интерв."
+
+msgid "U-Turn"
+msgstr "Разворот"
+
+msgid "Change Mode"
+msgstr "Режим"
+
+msgid "Take a Break"
+msgstr "Перерыв"
+
+msgid "Join Rider"
+msgstr "Примкнуть"
+
+msgid "Change Route"
+msgstr "Маршрут"
+
+msgid "Cruise Control"
+msgstr "Круиз"
+
+msgid "Camera View"
+msgstr "Камера"
+
+msgid "HUD"
+msgstr "HUD"
+
+msgid "Map"
+msgstr "Карта"
+
+msgid "Spectate"
+msgstr "Наблюдать"
+
+msgid "Power-up 1"
+msgstr "Бонус 1"
+
+msgid "Power-up 2"
+msgstr "Бонус 2"
+
+msgid "Power-up 3"
+msgstr "Бонус 3"
+
+msgid "Retry"
+msgstr "Повторить"
+
+msgid "Choose “OBC Remote” in your indoor app"
+msgstr "Выберите «OBC Remote» в велоприложении"
+
+msgid "Connected to %s"
+msgstr "Подключено: %s"
+
+msgid "an app"
+msgstr "приложение"
+
+msgid "Bluetooth: %s"
+msgstr "Bluetooth: %s"
+
+msgid "Network: %s"
+msgstr "Сеть: %s"
+
+msgid "ready"
+msgstr "готово"
+
+msgid "ready, may be listed as “%s”"
+msgstr "готово, может отображаться как «%s»"
+
+msgid "starting…"
+msgstr "запуск…"
+
+msgid "no port could be opened."
+msgstr "не удалось открыть порт."
+
+msgid "not connected to Wi-Fi."
+msgstr "нет подключения к Wi-Fi."
+
+msgid "this phone cannot announce itself on the network."
+msgstr "этот телефон не может объявить себя в сети."
+
+msgid "could not be announced (code %s)."
+msgstr "не удалось объявить (код %s)."
+
+msgid "this phone has no Bluetooth."
+msgstr "в этом телефоне нет Bluetooth."
+
+msgid "allow “Nearby devices” for OBC Remote in the system settings."
+msgstr "разрешите OBC Remote «Устройства поблизости» в настройках."
+
+msgid "this phone cannot act as a Bluetooth controller."
+msgstr "этот телефон не может работать как Bluetooth-контроллер."
+
+msgid "did not start."
+msgstr "не удалось запустить."
+
+msgid "did not start (code %s)."
+msgstr "не удалось запустить (код %s)."
+
+msgid "turned off."
+msgstr "выключен."
+
+msgid "port %s, only announced on Android."
+msgstr "порт %s, объявляется только на Android."
+
+msgid "only available on Android."
+msgstr "доступен только на Android."

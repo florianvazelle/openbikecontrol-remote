@@ -1,0 +1,19 @@
+// Godot Android plugin (v2) with what Godot cannot do itself: a Bluetooth LE peripheral and mDNS announcements.
+pluginManagement {
+    plugins {
+        id 'com.android.library' version '8.6.1'
+        id 'org.jetbrains.kotlin.android' version '2.1.21'
+    }
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = 'obc-remote'

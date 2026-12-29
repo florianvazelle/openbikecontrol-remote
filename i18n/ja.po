@@ -1,0 +1,175 @@
+msgid ""
+msgstr ""
+"Language: ja\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Shift Up"
+msgstr "ギア +"
+
+msgid "Shift Down"
+msgstr "ギア −"
+
+msgid "Up"
+msgstr "上"
+
+msgid "Down"
+msgstr "下"
+
+msgid "Left"
+msgstr "左"
+
+msgid "Right"
+msgstr "右"
+
+msgid "Select"
+msgstr "決定"
+
+msgid "Back"
+msgstr "戻る"
+
+msgid "Menu"
+msgstr "メニュー"
+
+msgid "Home"
+msgstr "ホーム"
+
+msgid "Steer Left"
+msgstr "左に曲がる"
+
+msgid "Steer Right"
+msgstr "右に曲がる"
+
+msgid "Brake"
+msgstr "ブレーキ"
+
+msgid "Emote"
+msgstr "エモート"
+
+msgid "Push to Talk"
+msgstr "話す"
+
+msgid "Screenshot"
+msgstr "スクショ"
+
+msgid "Harder"
+msgstr "重く"
+
+msgid "Easier"
+msgstr "軽く"
+
+msgid "Skip Interval"
+msgstr "次の区間"
+
+msgid "Pause"
+msgstr "一時停止"
+
+msgid "Resume"
+msgstr "再開"
+
+msgid "Lap"
+msgstr "ラップ"
+
+msgid "Prev Interval"
+msgstr "前の区間"
+
+msgid "U-Turn"
+msgstr "Uターン"
+
+msgid "Change Mode"
+msgstr "モード変更"
+
+msgid "Take a Break"
+msgstr "休憩"
+
+msgid "Join Rider"
+msgstr "合流"
+
+msgid "Change Route"
+msgstr "コース変更"
+
+msgid "Cruise Control"
+msgstr "クルーズ"
+
+msgid "Camera View"
+msgstr "カメラ"
+
+msgid "HUD"
+msgstr "HUD"
+
+msgid "Map"
+msgstr "マップ"
+
+msgid "Spectate"
+msgstr "観戦"
+
+msgid "Power-up 1"
+msgstr "アイテム 1"
+
+msgid "Power-up 2"
+msgstr "アイテム 2"
+
+msgid "Power-up 3"
+msgstr "アイテム 3"
+
+msgid "Retry"
+msgstr "再試行"
+
+msgid "Choose “OBC Remote” in your indoor app"
+msgstr "サイクリングアプリで「OBC Remote」を選んでください"
+
+msgid "Connected to %s"
+msgstr "接続中: %s"
+
+msgid "an app"
+msgstr "アプリ"
+
+msgid "Bluetooth: %s"
+msgstr "Bluetooth: %s"
+
+msgid "Network: %s"
+msgstr "ネットワーク: %s"
+
+msgid "ready"
+msgstr "準備完了"
+
+msgid "ready, may be listed as “%s”"
+msgstr "準備完了、「%s」と表示される場合があります"
+
+msgid "starting…"
+msgstr "起動中…"
+
+msgid "no port could be opened."
+msgstr "ポートを開けませんでした。"
+
+msgid "not connected to Wi-Fi."
+msgstr "Wi-Fiに接続されていません。"
+
+msgid "this phone cannot announce itself on the network."
+msgstr "この端末はネットワーク上で自身を通知できません。"
+
+msgid "could not be announced (code %s)."
+msgstr "通知できませんでした（コード %s）。"
+
+msgid "this phone has no Bluetooth."
+msgstr "この端末にはBluetoothがありません。"
+
+msgid "allow “Nearby devices” for OBC Remote in the system settings."
+msgstr "設定でOBC Remoteに「付近のデバイス」を許可してください。"
+
+msgid "this phone cannot act as a Bluetooth controller."
+msgstr "この端末はBluetoothコントローラーとして使えません。"
+
+msgid "did not start."
+msgstr "起動できませんでした。"
+
+msgid "did not start (code %s)."
+msgstr "起動できませんでした（コード %s）。"
+
+msgid "turned off."
+msgstr "オフになっています。"
+
+msgid "port %s, only announced on Android."
+msgstr "ポート %s、通知はAndroidのみ。"
+
+msgid "only available on Android."
+msgstr "Androidでのみ利用できます。"

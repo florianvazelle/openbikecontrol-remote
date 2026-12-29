@@ -1,0 +1,11 @@
+.godot/
+/android/
+/build/
+android-plugin/build/
+android-plugin/.gradle/
+android-plugin/.kotlin/
+android-plugin/local.properties
+# Built by android-plugin/
+addons/obc_remote_android/bin/
+*.keystore
+*.jks

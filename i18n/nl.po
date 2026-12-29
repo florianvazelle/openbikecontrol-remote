@@ -1,0 +1,175 @@
+msgid ""
+msgstr ""
+"Language: nl\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Shift Up"
+msgstr "Verzet +"
+
+msgid "Shift Down"
+msgstr "Verzet −"
+
+msgid "Up"
+msgstr "Omhoog"
+
+msgid "Down"
+msgstr "Omlaag"
+
+msgid "Left"
+msgstr "Links"
+
+msgid "Right"
+msgstr "Rechts"
+
+msgid "Select"
+msgstr "Kiezen"
+
+msgid "Back"
+msgstr "Terug"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Home"
+msgstr "Start"
+
+msgid "Steer Left"
+msgstr "Stuur links"
+
+msgid "Steer Right"
+msgstr "Stuur rechts"
+
+msgid "Brake"
+msgstr "Remmen"
+
+msgid "Emote"
+msgstr "Emote"
+
+msgid "Push to Talk"
+msgstr "Praten"
+
+msgid "Screenshot"
+msgstr "Schermfoto"
+
+msgid "Harder"
+msgstr "Zwaarder"
+
+msgid "Easier"
+msgstr "Lichter"
+
+msgid "Skip Interval"
+msgstr "Interval verder"
+
+msgid "Pause"
+msgstr "Pauze"
+
+msgid "Resume"
+msgstr "Hervatten"
+
+msgid "Lap"
+msgstr "Ronde"
+
+msgid "Prev Interval"
+msgstr "Interval terug"
+
+msgid "U-Turn"
+msgstr "Omkeren"
+
+msgid "Change Mode"
+msgstr "Modus"
+
+msgid "Take a Break"
+msgstr "Rustpauze"
+
+msgid "Join Rider"
+msgstr "Meerijden"
+
+msgid "Change Route"
+msgstr "Andere route"
+
+msgid "Cruise Control"
+msgstr "Cruisecontrol"
+
+msgid "Camera View"
+msgstr "Camera"
+
+msgid "HUD"
+msgstr "HUD"
+
+msgid "Map"
+msgstr "Kaart"
+
+msgid "Spectate"
+msgstr "Toekijken"
+
+msgid "Power-up 1"
+msgstr "Power-up 1"
+
+msgid "Power-up 2"
+msgstr "Power-up 2"
+
+msgid "Power-up 3"
+msgstr "Power-up 3"
+
+msgid "Retry"
+msgstr "Opnieuw"
+
+msgid "Choose “OBC Remote” in your indoor app"
+msgstr "Kies ‘OBC Remote’ in je indoor-app"
+
+msgid "Connected to %s"
+msgstr "Verbonden met %s"
+
+msgid "an app"
+msgstr "een app"
+
+msgid "Bluetooth: %s"
+msgstr "Bluetooth: %s"
+
+msgid "Network: %s"
+msgstr "Netwerk: %s"
+
+msgid "ready"
+msgstr "gereed"
+
+msgid "ready, may be listed as “%s”"
+msgstr "gereed, heet mogelijk ‘%s’"
+
+msgid "starting…"
+msgstr "starten…"
+
+msgid "no port could be opened."
+msgstr "er kon geen poort worden geopend."
+
+msgid "not connected to Wi-Fi."
+msgstr "niet verbonden met wifi."
+
+msgid "this phone cannot announce itself on the network."
+msgstr "deze telefoon kan zich niet aankondigen op het netwerk."
+
+msgid "could not be announced (code %s)."
+msgstr "aankondigen mislukt (code %s)."
+
+msgid "this phone has no Bluetooth."
+msgstr "deze telefoon heeft geen bluetooth."
+
+msgid "allow “Nearby devices” for OBC Remote in the system settings."
+msgstr "sta ‘Apparaten in de buurt’ toe voor OBC Remote in de instellingen."
+
+msgid "this phone cannot act as a Bluetooth controller."
+msgstr "deze telefoon kan niet als bluetooth-controller werken."
+
+msgid "did not start."
+msgstr "starten mislukt."
+
+msgid "did not start (code %s)."
+msgstr "starten mislukt (code %s)."
+
+msgid "turned off."
+msgstr "uitgeschakeld."
+
+msgid "port %s, only announced on Android."
+msgstr "poort %s, alleen aangekondigd op Android."
+
+msgid "only available on Android."
+msgstr "alleen beschikbaar op Android."
